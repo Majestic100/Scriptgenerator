@@ -1,0 +1,9 @@
+# .github/CODEOWNERS
+# Files that decide what passes, and risky paths. Changes to these should be reviewed by the owner.
+/.github/            @Majestic100
+/.claude/            @Majestic100
+/scripts/check.sh    @Majestic100
+/package.json        @Majestic100
+/tsconfig.json       @Majestic100
+/render.yaml         @Majestic100
+/REVIEW.md           @Majestic100
